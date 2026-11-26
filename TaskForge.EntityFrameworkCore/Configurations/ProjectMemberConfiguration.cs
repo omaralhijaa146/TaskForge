@@ -4,7 +4,7 @@ using TaskForge.Domain.Projects.ProjectMembers;
 
 namespace TaskForge.EntityFrameworkCore.Configurations;
 
-public class ProjectMemberConfiguration : IEntityTypeConfiguration<ProjectMember>
+internal sealed class ProjectMemberConfiguration : IEntityTypeConfiguration<ProjectMember>
 {
     public void Configure(EntityTypeBuilder<ProjectMember> builder)
     {

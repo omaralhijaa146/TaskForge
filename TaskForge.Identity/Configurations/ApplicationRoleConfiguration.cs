@@ -4,7 +4,7 @@ using TaskForge.Identity.Models.Roles;
 
 namespace TaskForge.Identity.Configurations;
 
-public class ApplicationRoleConfiguration : IEntityTypeConfiguration<ApplicationRole>
+internal sealed class ApplicationRoleConfiguration : IEntityTypeConfiguration<ApplicationRole>
 {
     public void Configure(EntityTypeBuilder<ApplicationRole> builder)
     {
