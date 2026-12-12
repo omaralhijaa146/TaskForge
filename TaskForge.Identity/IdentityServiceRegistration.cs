@@ -3,8 +3,8 @@ using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using TaskForge.Domain.Shared;
 using TaskForge.EntityFrameworkCore.Shared;
-using TaskForge.Identity.Models.Roles;
-using TaskForge.Identity.Models.Users;
+using TaskForge.Identity.Roles;
+using TaskForge.Identity.Users;
 
 namespace TaskForge.Identity;
 

@@ -1,7 +1,6 @@
-﻿using TaskForge.Domain.Shared.Audits;
-using TaskForge.Domain.Shared.Entities;
+﻿using TaskForge.Domain.Shared.Entities;
 
-namespace TaskForge.Domain.Audits;
+namespace TaskForge.Domain.Shared.Audits;
 
 public abstract class AuditedEntity:IEntity,IAudited
 {

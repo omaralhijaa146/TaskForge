@@ -1,8 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using TaskForge.Identity.Models.Roles;
 
-namespace TaskForge.Identity.Configurations;
+namespace TaskForge.Identity.Roles.Configurations;
 
 internal sealed class ApplicationRoleConfiguration : IEntityTypeConfiguration<ApplicationRole>
 {

@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore.ChangeTracking;
 using TaskForge.Domain.Shared.Audits;
+using TaskForge.Domain.Shared.Audits.CreationAudit;
+using TaskForge.Domain.Shared.Audits.ModificationAudit;
 
 namespace TaskForge.EntityFrameworkCore.Shared.Interceptors;
 

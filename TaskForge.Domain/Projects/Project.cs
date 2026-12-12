@@ -1,4 +1,4 @@
-using TaskForge.Domain.Audits;
+using TaskForge.Domain.Shared.Audits;
 
 namespace TaskForge.Domain.Projects;
 

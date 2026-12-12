@@ -7,7 +7,6 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\TaskForge.Application\TaskForge.Application.csproj" />
       <ProjectReference Include="..\TaskForge.EntityFrameworkCore.Shared\TaskForge.EntityFrameworkCore.Shared.csproj" />
     </ItemGroup>
 

@@ -1,3 +1,3 @@
-﻿namespace TaskForge.Domain.Shared.Audits;
+﻿namespace TaskForge.Domain.Shared.Audits.CreationAudit;
 
 public interface ICreationAudited : IHasCreationTime, IHasCreatedBy;

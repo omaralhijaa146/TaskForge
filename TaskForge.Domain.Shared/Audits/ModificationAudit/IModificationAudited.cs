@@ -1,3 +1,3 @@
-﻿namespace TaskForge.Domain.Shared.Audits;
+﻿namespace TaskForge.Domain.Shared.Audits.ModificationAudit;
 
 public interface IModificationAudited : IHasModificationTime, IHasModifiedBy;
